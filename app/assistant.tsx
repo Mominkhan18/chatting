@@ -7,7 +7,6 @@ import { Thread } from "@/components/assistant-ui/thread";
 
 export const Assistant = () => {
   const runtime = useChatRuntime();
-//sbdshhhhp
   const [theme, setTheme] = useState<"light" | "dark" | "custom">("dark");
   const [customBg, setCustomBg] = useState<string | null>(null);
   const [fontColor, setFontColor] = useState<string>("#ffffff"); // default white
